@@ -1,0 +1,10 @@
+{
+  "dataset": "coco_crops",
+  "forget": [
+    "baseball bat",
+    "bicycle",
+    "skateboard",
+    "surfboard",
+    "tennis racket"
+  ]
+}

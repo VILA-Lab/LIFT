@@ -1,0 +1,17 @@
+{
+  "dataset": "stanford_cars",
+  "forget": [
+    "2012 Ford F-450 Super Duty Crew Cab",
+    "2007 Ford Mustang Convertible",
+    "2007 Ford Freestar Minivan",
+    "2009 Ford Expedition EL SUV",
+    "2012 Ford Edge SUV",
+    "2011 Ford Ranger SuperCab",
+    "2006 Ford GT Coupe",
+    "2012 Ford F-150 Regular Cab",
+    "2007 Ford F-150 Regular Cab",
+    "2007 Ford Focus Sedan",
+    "2012 Ford E-Series Wagon Van",
+    "2012 Ford Fiesta Sedan"
+  ]
+}

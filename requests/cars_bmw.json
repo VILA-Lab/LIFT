@@ -1,0 +1,18 @@
+{
+  "dataset": "stanford_cars",
+  "forget": [
+    "2012 BMW ActiveHybrid 5 Sedan",
+    "2012 BMW 1 Series Convertible",
+    "2012 BMW 1 Series Coupe",
+    "2012 BMW 3 Series Sedan",
+    "2012 BMW 3 Series Wagon",
+    "2007 BMW 6 Series Convertible",
+    "2007 BMW X5 SUV",
+    "2012 BMW X6 SUV",
+    "2012 BMW M3 Coupe",
+    "2010 BMW M5 Sedan",
+    "2010 BMW M6 Convertible",
+    "2012 BMW X3 SUV",
+    "2012 BMW Z4 Convertible"
+  ]
+}

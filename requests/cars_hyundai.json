@@ -1,0 +1,16 @@
+{
+  "dataset": "stanford_cars",
+  "forget": [
+    "2012 Hyundai Veloster Hatchback",
+    "2012 Hyundai Santa Fe SUV",
+    "2012 Hyundai Tucson SUV",
+    "2012 Hyundai Veracruz SUV",
+    "2012 Hyundai Sonata Hybrid Sedan",
+    "2007 Hyundai Elantra Sedan",
+    "2012 Hyundai Accent Sedan",
+    "2012 Hyundai Genesis Sedan",
+    "2012 Hyundai Sonata Sedan",
+    "2012 Hyundai Elantra Touring Hatchback",
+    "2012 Hyundai Azera Sedan"
+  ]
+}

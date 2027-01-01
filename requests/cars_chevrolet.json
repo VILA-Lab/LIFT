@@ -1,0 +1,27 @@
+{
+  "dataset": "stanford_cars",
+  "forget": [
+    "2012 Chevrolet Silverado 1500 Hybrid Crew Cab",
+    "2012 Chevrolet Corvette Convertible",
+    "2012 Chevrolet Corvette ZR1",
+    "2007 Chevrolet Corvette Ron Fellows Edition Z06",
+    "2012 Chevrolet Traverse SUV",
+    "2012 Chevrolet Camaro Convertible",
+    "2010 Chevrolet HHR SS",
+    "2007 Chevrolet Impala Sedan",
+    "2012 Chevrolet Tahoe Hybrid SUV",
+    "2012 Chevrolet Sonic Sedan",
+    "2007 Chevrolet Express Cargo Van",
+    "2012 Chevrolet Avalanche Crew Cab",
+    "2010 Chevrolet Cobalt SS",
+    "2010 Chevrolet Malibu Hybrid Sedan",
+    "2009 Chevrolet TrailBlazer SS",
+    "2012 Chevrolet Silverado 2500HD Regular Cab",
+    "2007 Chevrolet Silverado 1500 Classic Extended Cab",
+    "2007 Chevrolet Express Van",
+    "2007 Chevrolet Monte Carlo Coupe",
+    "2007 Chevrolet Malibu Sedan",
+    "2012 Chevrolet Silverado 1500 Extended Cab",
+    "2012 Chevrolet Silverado 1500 Regular Cab"
+  ]
+}

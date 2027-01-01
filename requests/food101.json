@@ -1,0 +1,15 @@
+{
+  "dataset": "food101",
+  "forget": [
+    "beef_carpaccio",
+    "cheesecake",
+    "chicken_curry",
+    "croque_madame",
+    "french_onion_soup",
+    "greek_salad",
+    "pancakes",
+    "spaghetti_bolognese",
+    "steak",
+    "sushi"
+  ]
+}

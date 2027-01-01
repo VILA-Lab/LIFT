@@ -1,0 +1,15 @@
+{
+  "dataset": "domainnet_real",
+  "forget": [
+    "bird",
+    "mug",
+    "peas",
+    "sandwich",
+    "squirrel",
+    "sun",
+    "sweater",
+    "truck",
+    "watermelon",
+    "windmill"
+  ]
+}

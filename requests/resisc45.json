@@ -1,0 +1,10 @@
+{
+  "dataset": "resisc45",
+  "forget": [
+    "circular farmland",
+    "dense residential",
+    "overpass",
+    "river",
+    "runway"
+  ]
+}

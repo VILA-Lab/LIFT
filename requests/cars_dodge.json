@@ -1,0 +1,20 @@
+{
+  "dataset": "stanford_cars",
+  "forget": [
+    "2012 Dodge Caliber Wagon",
+    "2007 Dodge Caliber Wagon",
+    "1997 Dodge Caravan Minivan",
+    "2010 Dodge Ram Pickup 3500 Crew Cab",
+    "2009 Dodge Ram Pickup 3500 Quad Cab",
+    "2009 Dodge Sprinter Cargo Van",
+    "2012 Dodge Journey SUV",
+    "2010 Dodge Dakota Crew Cab",
+    "2007 Dodge Dakota Club Cab",
+    "2008 Dodge Magnum Wagon",
+    "2011 Dodge Challenger SRT8",
+    "2012 Dodge Durango SUV",
+    "2007 Dodge Durango SUV",
+    "2012 Dodge Charger Sedan",
+    "2009 Dodge Charger SRT-8"
+  ]
+}

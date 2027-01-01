@@ -1,0 +1,10 @@
+{
+  "dataset": "dtd",
+  "forget": [
+    "grid",
+    "honeycombed",
+    "paisley",
+    "pleated",
+    "stained"
+  ]
+}

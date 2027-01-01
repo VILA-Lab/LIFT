@@ -1,0 +1,8 @@
+{
+  "dataset": "eurosat",
+  "forget": [
+    "Annual Crop Land",
+    "Industrial Buildings",
+    "River"
+  ]
+}

@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Official implementation of our paper</b>
-  <a href="https://arxiv.org/abs/2612.42126"><img src="https://img.shields.io/badge/arXiv-B31B1B?logo=arxiv&amp;logoColor=white" alt="arXiv" align="middle"></a>
+  <a href="https://arxiv.org/abs/2612.42126"><img src="https://img.shields.io/badge/arXiv-B31B1B?logo=arxiv&amp;logoColor=white" alt="arXiv" align="absmiddle"></a>
 </p>
 
 <p align="center">
